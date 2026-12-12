@@ -84,8 +84,9 @@ Numbered to be read in order — each builds on the previous.
 | 38 | GPT-Live-1 (Sep 2026) | Full-duplex voice model; $0.05/min; interrupt-safe; backend agent delegation |
 | 39 | Decisions API (GA Oct 22, 2026) | `POST /v1/decisions` with `gpt-6-luna`: predicate/choice/score answers, `input_json`, prompt caching |
 | 40 | GPT-Image-2.6 (Nov 2026) | Flare and Sunburst, adjustable complexity, SVG and animated GIF output, markup-guided edits |
+| 41 | GPT-6.3 Astra (Dec 2026) | `video_read` tool, audio input, persistent reasoning beta (`clock` tool, 24h deadline) |
 
-## Model lineup snapshot (November 2026)
+## Model lineup snapshot (December 2026)
 
 | Model | Input $/M | Output $/M | Context | When to reach for it |
 |---|---|---|---|---|
@@ -107,6 +108,7 @@ Numbered to be read in order — each builds on the previous.
 | `gpt-6.1-terra` | 1.00 | 5.00 | 1.05M | Oct 26. Fast/efficient visual reasoning, computer use, writing; cached input $0.05/M; 128K max output |
 | `gpt-6.2-sol` | 2.00 | 10.00 | 1.05M | Nov 17. Everyday coding/agent work; cached input $0.10/M; 128K max output; tool calling needs Responses API |
 | `gpt-6.2-astra` | 8.00 | 40.00 | 1.05M | Nov 17. Demanding reasoning/coding; effort low–max; cached input $0.40/M; 20% cheaper than 6-astra |
+| `gpt-6.3-astra` | 8.00 | 40.00 | 1.05M | Dec 11. Complex coding/visual design/research; audio input; `video_read`; persistent reasoning; cached $0.40/M; no Ultrafast |
 | `gpt-6-astra` | 10.00 | 50.00 | 1M | Sep 3. Hardest reasoning/coding/computer use/research; Fast 2×, Ultrafast 6× |
 | `gpt-5.3-codex` | — | — | — | Feb 24: dedicated agentic coding model |
 | ~~`gpt-5.2-codex`~~ | — | — | — | Jan 14: earlier codex generation. **Shut down Jul 23, 2026.** |
@@ -138,6 +140,8 @@ The following platform updates are relevant; items without a dedicated exercise 
 - **GPT-6.1 Sol** (Sep 29, 2026) — `gpt-6.1-sol`, same $2/$10/M pricing as gpt-6-sol but with a 95% cached-input discount ($0.10/M vs the standard 10% rule). Near-Astra coding and computer-use performance (75.2% DeepSWE v1.1 at high reasoning effort vs gpt-6-sol's 68.8%). 1.05M context, 128K max output. Multi-agent beta: the model can delegate to subagents within a single Responses API request. New default model in Codex. Ultrafast tier added Oct 8 ($12/$60/M, ~8× throughput). Compare via Exercise 04.
 - **GPT-6.1 Terra** (Oct 26, 2026) — `gpt-6.1-terra`, $1/$5/M, cached input $0.05/M, 1.05M context, 128K max output. Visual reasoning, precise computer use, natural writing; supports hosted shell, apply patch, skills, computer use, MCP, tool search. Compare via Exercise 04.
 - **GPT-6.2 Astra / Sol** (Nov 17, 2026) — `gpt-6.2-astra` ($8/$40/M) and `gpt-6.2-sol` ($2/$10/M); 1.05M context, 128K max output, text+image input. Responses migration notes: changed reasoning preservation when a conversation prefix is edited, and changed handling of top-level `instructions`. Supports Responses and Chat Completions. Fast is priced at 2× Standard, and Ultrafast at 3× Standard through Feb 28, 2027, then 6×. Flex is unavailable for these models. Compare via Exercise 04.
+- **GPT-6.3 Astra** (Dec 11, 2026) — `gpt-6.3-astra`, $8/$40/M, cached $0.40/M, cache writes $10/M (30 min) or $20/M (12h); 1.05M context, 128K max output; text/image/audio input; effort low–max; Fast 2×, Ultrafast unsupported; >272K input: $16/$0.80/$60. Healthcare variants (`gpt-6.3-astra-healthcare`, `gpt-6.1-terra-healthcare`, `gpt-6-luna-healthcare`) for eligible customers. See Exercise 41.
+- **Video understanding tool `video_read`** (Dec 11, 2026) and **persistent reasoning beta** (up to 24h per turn) — see Exercise 41.
 - **Responses background completion window (public beta, Nov 17)** — 2-hour (30% off) or 8-hour (40% off) windows for `gpt-6.2-astra`, `gpt-6.2-sol`, `gpt-6.1-terra`, `gpt-6-luna`. Flex winds down for older models. Not yet covered by an exercise.
 - **GPT-Image-2.6 Sunburst/Flare** (Nov 4) — `gpt-image-2.6-sunburst`/`-flare`: adjustable complexity, SVG and animated GIF output, markup-guided editing (also on 2.5). See Exercise 40.
 - **GPT-Live-1.1** (Nov 19) — `gpt-live-1.1` on `v1/live/sessions`; improved multilingual pronunciation, accent consistency, and transcription; WebRTC standby mode; outbound SIP calling GA (Nov 2). See Exercise 38 for GPT-Live-1.
