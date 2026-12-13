@@ -26,6 +26,10 @@ PRICING = {
     # Background completion windows (beta): 2h = 30% off, 8h = 40% off Standard (not tracked).
     "gpt-6.2-astra": {"input": 8.00,  "output": 40.00,  "cached_input": 0.40},
     "gpt-6.2-sol":   {"input": 2.00,  "output": 10.00,  "cached_input": 0.10},
+    # GPT-6.3 Astra (December 11, 2026) — cache writes $10/M (30 min) or $20/M (12h).
+    # >272K input: $16 in / $0.80 cached / $60 out for the whole request (not tracked).
+    # Batch = 50% off; Fast = 2x; Ultrafast unsupported.
+    "gpt-6.3-astra": {"input": 8.00,  "output": 40.00,  "cached_input": 0.40},
     # GPT-6.1 Sol (September 29, 2026) — same $/token as gpt-6-sol but 95% cache discount
     # Cache writes $2.50/M; >272K input: 2x input + 1.5x output (not tracked).
     "gpt-6.1-sol":   {"input": 2.00,  "output": 10.00,  "cached_input": 0.10},
