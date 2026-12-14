@@ -43,6 +43,8 @@ MODELS = [
     # GPT-6.2 family — November 17, 2026. Text+image in, text out; 1.05M context, 128K max output.
     # Tool calling requires the Responses API. Not available on Flex processing.
     "gpt-6.2-sol", "gpt-6.2-astra",
+    # GPT-6.3 Astra — December 11, 2026. Text+image+audio in, text out; 1.05M context, 128K max output.
+    "gpt-6.3-astra",
 ]
 
 # Standard pricing per 1M tokens
@@ -68,6 +70,7 @@ PRICING = {
     "gpt-6.1-terra":  {"input": 1.00,  "output": 5.00},   # cached input $0.05/M
     "gpt-6.2-sol":    {"input": 2.00,  "output": 10.00},
     "gpt-6.2-astra":  {"input": 8.00,  "output": 40.00},
+    "gpt-6.3-astra":  {"input": 8.00,  "output": 40.00},  # >272K input: $16/$60 for whole request
     "gpt-6-astra":    {"input": 10.00, "output": 50.00},  # standard, <=272K input
 }
 
