@@ -26,6 +26,10 @@ Custom voices (GA Oct 16, 2026):
   Project API key needs the custom_voice write permission.
 
 Requires: pip install "openai[realtime]>=3.8.0"
+GPT-Live-1.2 (Dec 18, 2026): `gpt-live-1.2` adds live video input over WebRTC, ten new voices,
+  session.speech_eagerness ("low"|"medium"|"high", default "medium"), and
+  session.delegation.responses.include_input_audio.
+
 Reference: https://openai.com/index/introducing-gpt-live-1-in-the-api/
 """
 
