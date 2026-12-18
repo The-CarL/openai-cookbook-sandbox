@@ -158,4 +158,4 @@ The following platform updates are relevant; items without a dedicated exercise 
 - **Hosted Evals product** (`client.evals.*`)
 - **Batch API** (50% pricing for async workloads)
 - **Background mode** for long-running responses (see also background completion windows above)
-- **~~Fine-tuning~~ (self-serve shut down Dec 15, 2026)** — new fine-tuning jobs and job history can no longer be created/retrieved; existing fine-tuned models stay usable for inference (find them via `GET /v1/models`) until their base model shuts down..
+- **~~Fine-tuning~~ (self-serve shut down Dec 15, 2026)** — new fine-tuning jobs and job history can no longer be created/retrieved; existing fine-tuned models stay usable for inference (find them via `GET /v1/models`) until their base model shuts down.
