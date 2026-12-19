@@ -144,6 +144,7 @@ The following platform updates are relevant; items without a dedicated exercise 
 - **Video understanding tool `video_read`** (Dec 11, 2026) and **persistent reasoning beta** (up to 24h per turn) — see Exercise 41.
 - **Responses background completion window (public beta, Nov 17)** — 2-hour (30% off) or 8-hour (40% off) windows for `gpt-6.2-astra`, `gpt-6.2-sol`, `gpt-6.1-terra`, `gpt-6-luna`. Flex winds down for older models. Not yet covered by an exercise.
 - **GPT-Image-2.6 Sunburst/Flare** (Nov 4) — `gpt-image-2.6-sunburst`/`-flare`: adjustable complexity, SVG and animated GIF output, markup-guided editing (also on 2.5). See Exercise 40.
+- **GPT-Live-1.2** (Dec 18) — `gpt-live-1.2` accepts live video input on voice calls (include video in the WebRTC offer); 10 new voices (tanyang, bailin, senda, lino, yaz, orkun, sandeul, aabha, yomna, nader); `session.speech_eagerness` (`low`/`medium`/`high`); `session.delegation.responses.include_input_audio`. See Exercise 38.
 - **GPT-Live-1.1** (Nov 19) — `gpt-live-1.1` on `v1/live/sessions`; improved multilingual pronunciation, accent consistency, and transcription; WebRTC standby mode; outbound SIP calling GA (Nov 2). See Exercise 38 for GPT-Live-1.
 - **Agents API updates** (Oct 30) — session tool-list replacement, background compaction by default, model-based tool and permission review with `review: "auto_review"`, and opt-in `experimental.time_awareness`. See Exercise 37.
 - **Specialized models** — `gpt-6-cyber` (Nov 5, Daybreak approval), `gpt-6-rosalind` (Oct 30, approved orgs), `omni-moderation-csam-latest` (Nov 16, approved orgs).
@@ -162,4 +163,4 @@ The following platform updates are relevant; items without a dedicated exercise 
 - **Hosted Evals product** (`client.evals.*`)
 - **Batch API** (50% pricing for async workloads)
 - **Background mode** for long-running responses (see also background completion windows above)
-- **Fine-tuning + distillation**
+- **~~Fine-tuning~~ (self-serve shut down Dec 15, 2026)** — new fine-tuning jobs and job history can no longer be created/retrieved; existing fine-tuned models stay usable for inference (find them via `GET /v1/models`) until their base model shuts down.
